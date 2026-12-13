@@ -20,3 +20,4 @@ Summaries outlining key product details.
  - [OneInchEye Camera Board](cef168-product-brief-oneincheye-camera.pdf)
  - [FourthirdsEye Camera Board](cef168-product-brief-fourthirdseye-camera.pdf)
  - [Astronomy Camera (T Mount)](cef135-product-brief-M42-astro.pdf)
+ - [Industrial Camera (C Mount)](cef135-product-brief-industrial-camera.pdf)
