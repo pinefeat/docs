@@ -19,5 +19,6 @@ Summaries outlining key product details.
  - [Arducam IMX708 Camera Module (M12 Mount variant)](cef168-product-brief-arducam-imx708.pdf)
  - [OneInchEye Camera Board](cef168-product-brief-oneincheye-camera.pdf)
  - [FourthirdsEye Camera Board](cef168-product-brief-fourthirdseye-camera.pdf)
+ - [Astronomy Camera (M54 Thread)](cef135-product-brief-M54-astro.pdf)
  - [Astronomy Camera (T Mount)](cef135-product-brief-M42-astro.pdf)
  - [Industrial Camera (C Mount)](cef135-product-brief-industrial-camera.pdf)
